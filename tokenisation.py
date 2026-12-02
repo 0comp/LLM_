@@ -52,7 +52,7 @@ class Tokens:
         pass
 
     def merge_one(self):
-    # 1. count pairs inside every word
+    # 1. count pairs inside every wordd
            
         
 
