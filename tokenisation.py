@@ -25,6 +25,8 @@ print("read data")
 #val_data = data[n:]
 
 
+
+
 class Tokens:
     def __init__(self, data, vocab_size):
         
@@ -45,18 +47,30 @@ class Tokens:
         self.s_to_t = {ch:i for i,ch in enumerate(self.tokens)}
         self.t_to_s = {i:ch for i,ch in enumerate(self.tokens)}
         
-        self.encode = lambda s: [self.s_to_t[c] for c in s]
+        #self.encode = lambda s: [self.s_to_t[c] for c in s]
         self.decode = lambda l: "".join([self.t_to_s[i] for i in l])
 
         
         pass
-
-    def merge_one(self):
-    # 1. count pairs inside every wordd
-           
+    def save(self):
+        self.saved_tokens = self.data
+        pass
+    def encode(self, text):
+        text = text.split()
+        print(text)
+        prominant = []
+        for word in text:
+            prominant = next((key for key in sorted(self.s_to_t, key=len, reverse=True) if key in word), None)
+            x = self.s_to_t[prominant]
+            print(x)
+              
         
 
-    # 2. stop if no pairs are left, otherwise pick the winner
+        print(prominant)
+
+
+
+    def merge_one(self):
         if not self.pair_counts:
             return self.data, None, len(self.tokens)
         left_symbol, right_symbol = max(self.pair_counts, key=self.pair_counts.get)
@@ -107,5 +121,8 @@ class Tokens:
         
 
 
-data = Tokens(text)
-data.merge(2000)
+data = Tokens(text, 100)
+
+print(data.data)
+data.encode("the")
+#data.merge(2000)
