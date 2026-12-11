@@ -1,0 +1,232 @@
+{
+ "tmp_dir": "C:\\Users\\ozzyb\\AppData\\Local\\Temp\\tok_timing_v9prg4hk",
+ "read_file": 0.002099200035445392,
+ "chars": 1115392,
+ "cuda_warmup": 0.028500800020992756,
+ "v1000": {
+  "char_set": 0.005949299898929894,
+  "regex_split": 0.04052350006531924,
+  "word_counter": 0.0520367999561131,
+  "pair_counts": 0.025536099914461374,
+  "merge_total": 5.227943700039759,
+  "n_merges": 936,
+  "merge_per_100": [
+   1.4310115000698715,
+   0.631127400090918,
+   0.44678250001743436,
+   0.39054080029018223,
+   0.36898389970883727,
+   0.4439871998038143,
+   0.4273162998724729,
+   0.4133990005357191,
+   0.4424440998118371,
+   0.1451556000392884
+  ],
+  "build_lookup": 0.0001740000443533063,
+  "n_tokens": 1000,
+  "n_words_total": 294760,
+  "n_words_unique": 15055,
+  "encode_in_train": 6.926415599999018
+ },
+ "encode_vs_words": [
+  [
+   1000,
+   0.022393899969756603
+  ],
+  [
+   5000,
+   0.11636949994135648
+  ],
+  [
+   20000,
+   0.4575224999571219
+  ],
+  [
+   50000,
+   1.1555425999686122
+  ],
+  [
+   294760,
+   6.926415599999018
+  ]
+ ],
+ "encode_cached_comparison": 1.1515284000197425,
+ "cached_matches_original": true,
+ "save_json_dump": 0.0008923999266698956,
+ "save_torch_save": 0.008789699990302324,
+ "save_total_method": 0.00458860001526773,
+ "load_json_load": 0.006008700001984835,
+ "load_build_lookup": 0.00021119997836649418,
+ "load_torch_load": 0.010096599929966033,
+ "load_total_method": 0.0028384000761434436,
+ "decode_full": 0.04341739998199046,
+ "decode_roundtrip_ok": true,
+ "test_full_text": 7.2017654000082985,
+ "encoded_len": 437077,
+ "cprofile_top": [
+  {
+   "func": "tokenisation.py:19(train)",
+   "calls": 1,
+   "tottime": 0.0366884,
+   "cumtime": 16.444671800000002
+  },
+  {
+   "func": "tokenisation.py:49(encode)",
+   "calls": 1,
+   "tottime": 0.8919844,
+   "cumtime": 8.1812982
+  },
+  {
+   "func": "tokenisation.py:107(_merge)",
+   "calls": 1,
+   "tottime": 0.1109209,
+   "cumtime": 8.0730308
+  },
+  {
+   "func": "tokenisation.py:73(_merge_one)",
+   "calls": 936,
+   "tottime": 5.627876700000001,
+   "cumtime": 7.961668800000001
+  },
+  {
+   "func": "~:0(<built-in method builtins.next>)",
+   "calls": 437077,
+   "tottime": 0.0979609,
+   "cumtime": 6.7707496
+  },
+  {
+   "func": "tokenisation.py:57(<genexpr>)",
+   "calls": 874154,
+   "tottime": 6.7576843,
+   "cumtime": 6.7576843
+  },
+  {
+   "func": "__init__.py:898(__pos__)",
+   "calls": 936,
+   "tottime": 1.0496545000000002,
+   "cumtime": 1.0538391
+  },
+  {
+   "func": "~:0(<built-in method builtins.len>)",
+   "calls": 8406383,
+   "tottime": 0.6793140000000001,
+   "cumtime": 0.6793140000000001
+  },
+  {
+   "func": "~:0(<method 'append' of 'list' objects>)",
+   "calls": 3521973,
+   "tottime": 0.3991581,
+   "cumtime": 0.3991581
+  },
+  {
+   "func": "~:0(<built-in method builtins.max>)",
+   "calls": 936,
+   "tottime": 0.2634591,
+   "cumtime": 0.2634591
+  },
+  {
+   "func": "__init__.py:595(__init__)",
+   "calls": 938,
+   "tottime": 0.0036143000000000004,
+   "cumtime": 0.11514500000000001
+  },
+  {
+   "func": "__init__.py:669(update)",
+   "calls": 938,
+   "tottime": 0.0003304,
+   "cumtime": 0.11153070000000001
+  },
+  {
+   "func": "~:0(<built-in method _collections._count_elements>)",
+   "calls": 1,
+   "tottime": 0.049573700000000005,
+   "cumtime": 0.1111892
+  },
+  {
+   "func": "~:0(<method 'strip' of 'str' objects>)",
+   "calls": 731837,
+   "tottime": 0.1102495,
+   "cumtime": 0.1102495
+  },
+  {
+   "func": "__init__.py:209(findall)",
+   "calls": 2,
+   "tottime": 1.74e-05,
+   "cumtime": 0.0939567
+  },
+  {
+   "func": "~:0(<method 'findall' of 're.Pattern' objects>)",
+   "calls": 2,
+   "tottime": 0.0939259,
+   "cumtime": 0.0939259
+  },
+  {
+   "func": "~:0(<method 'find' of 'str' objects>)",
+   "calls": 437077,
+   "tottime": 0.0927225,
+   "cumtime": 0.0927225
+  },
+  {
+   "func": "~:0(<method 'replace' of 'str' objects>)",
+   "calls": 437077,
+   "tottime": 0.0848087,
+   "cumtime": 0.0848087
+  }
+ ],
+ "v500": {
+  "char_set": 0.007448200020007789,
+  "regex_split": 0.04590909997932613,
+  "word_counter": 0.088214399991557,
+  "pair_counts": 0.026049999985843897,
+  "merge_total": 3.2908386000199243,
+  "n_merges": 436,
+  "merge_per_100": [
+   1.5453621996566653,
+   0.5776312997331843,
+   0.5259996012318879,
+   0.4267142997123301,
+   0.15398309950251132
+  ],
+  "build_lookup": 0.00010229996405541897,
+  "n_tokens": 500,
+  "n_words_total": 294760,
+  "n_words_unique": 15055,
+  "encode_20k_words_sample": 0.29480619996320456
+ },
+ "v2000": {
+  "char_set": 0.006743000005371869,
+  "regex_split": 0.041110799997113645,
+  "word_counter": 0.058513600029982626,
+  "pair_counts": 0.0212106000399217,
+  "merge_total": 9.69639699999243,
+  "n_merges": 1936,
+  "merge_per_100": [
+   1.5124993992503732,
+   0.5529857988003641,
+   0.5510024997638538,
+   0.4608283002162352,
+   0.4389079997781664,
+   0.4246005999157205,
+   0.39508369972463697,
+   0.39944719919003546,
+   0.4271006000926718,
+   0.43833960057236254,
+   0.48895419971086085,
+   0.4122114006895572,
+   0.40389889967627823,
+   0.3975210002390668,
+   0.39177420048508793,
+   0.4293633997440338,
+   0.3849259997950867,
+   0.45442479953635484,
+   0.4350415002554655,
+   0.13451409968547523
+  ],
+  "build_lookup": 0.00034929998219013214,
+  "n_tokens": 2000,
+  "n_words_total": 294760,
+  "n_words_unique": 15055,
+  "encode_20k_words_sample": 0.7889787000603974
+ },
+ "total_runtime": 53.56143969995901
+}
